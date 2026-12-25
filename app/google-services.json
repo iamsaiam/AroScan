@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "209069509628",
+    "project_id": "aroscan-3f089",
+    "storage_bucket": "aroscan-3f089.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209069509628:android:f6e5239032495c90e48079",
+        "android_client_info": {
+          "package_name": "com.aroet.aroscan"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZTCNhV-U19zpH0WSHviyHNLxpg2mKmJk"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": "2"
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

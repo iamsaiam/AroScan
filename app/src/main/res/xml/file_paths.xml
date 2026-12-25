@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="documents" path="documents/" />
+    <files-path name="keep_images" path="keep_images/" />
+    <cache-path name="external_pdfs" path="external_pdfs/" />
+    <cache-path name="tool_results" path="tool_results/" />
+</paths>

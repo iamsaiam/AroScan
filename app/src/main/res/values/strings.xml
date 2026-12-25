@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AroScan</string>
+    <!-- Google-provided real AdMob IDs -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-5917787561927137~5069341220</string>
+    <string name="admob_banner_ad_unit_id" translatable="false">ca-app-pub-5917787561927137/7278973103</string>
+    <string name="admob_native_ad_unit_id" translatable="false">ca-app-pub-5917787561927137/8289123246</string>
+    <string name="admob_interstitial_ad_unit_id" translatable="false">ca-app-pub-5917787561927137/9566545895</string>
+</resources>
